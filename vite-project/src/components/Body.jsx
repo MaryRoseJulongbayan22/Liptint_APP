@@ -30,9 +30,9 @@ const Body = () => {
         >
           <button
             className="bg-white text-black px-6 py-2 rounded-lg font-serif font-bold text-2xl shadow-lg hover:bg-pink-400 active:scale-90 transition"
-            onClick={() => setPage("home")}
+            onClick={() => setPage("Products")}
           >
-            HOME
+            PRODUCTS
           </button>
 
           <button
